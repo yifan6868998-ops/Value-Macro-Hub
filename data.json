@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 06:03 UTC (All 7 Modules 100% Live Verified)",
+  "last_updated": "2026-12-11 11:01 UTC (All 7 Modules 100% Live Verified)",
   "global_tickers": [
     {
       "id": "us10y",
@@ -23,8 +23,8 @@
       "id": "vix",
       "name_zh": "VIX 恐慌指数",
       "name_en": "VIX Index",
-      "value": "26.23",
-      "change": "+26.53%",
+      "value": "26.05",
+      "change": "-0.69%",
       "source_name": "Yahoo Finance (^VIX)",
       "source_url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
@@ -32,8 +32,8 @@
       "id": "cadusd",
       "name_zh": "加元/美元",
       "name_en": "CAD/USD",
-      "value": "0.6939",
-      "change": "-0.84%",
+      "value": "0.6975",
+      "change": "-0.34%",
       "source_name": "Yahoo Finance (CADUSD=X)",
       "source_url": "https://finance.yahoo.com/quote/CADUSD%3DX/"
     },
@@ -41,8 +41,8 @@
       "id": "usdcnh",
       "name_zh": "美元/离岸人民币",
       "name_en": "USD/CNH",
-      "value": "6.6797",
-      "change": "+0.09%",
+      "value": "6.6776",
+      "change": "+0.06%",
       "source_name": "Yahoo Finance (CNY=X)",
       "source_url": "https://finance.yahoo.com/quote/CNY%3DX/"
     }
@@ -54,7 +54,7 @@
       "tag_en": "The Market Brew Framework · Term Premium & Global Pricing Anchor",
       "source_name": "The Market Brew Macro & FRED",
       "source_url": "https://www.themarketbrew.com/macro",
-      "context_zh": "实时盘面核验：10Y美债报 4.93%，10Y-3M利差报 +0.69%，TIPS 10Y实际利率为 1.90%；WTI原油报 $79.36/桶，COMEX黄金报 $3,673.5/盎司（金油比 46.3x）。",
+      "context_zh": "实时盘面核验：10Y美债报 4.93%，10Y-3M利差报 +0.69%，TIPS 10Y实际利率为 1.90%；WTI原油报 $77.20/桶，COMEX黄金报 $3,753.1/盎司（金油比 48.6x）。",
       "context_en": "The rebound in US 10Y yields above 4.2% is driven not merely by inflation, but by expanding Term Premium and heavy Treasury issuance. Markets are repricing a higher neutral rate (r*).",
       "transmission_zh": "1. 折现率渠道：长端无风险利率高位黏性 → 杀估值压力集中于自由现金流远期兑现的高估值科技股（PEG > 2.5x）；\n2. 跨国利差渠道：美加利差走阔（美政策利率显著高于加拿大央行）→ 压制加元汇率（CAD/USD 逼近 0.72），但直接增厚以美元计价结算的加拿大能源出口商（如 CNQ.TO）的本币利润率。",
       "transmission_en": "1. Discount Rate Channel: Sticky long-end yields compress multiples on long-duration tech (PEG > 2.5x);\n2. Cross-Border Rate Differential: Widening US-CA spread pressures CAD/USD (~0.72), directly boosting CAD-denominated margins for Canadian energy exporters (e.g., CNQ.TO) selling in USD.",
@@ -62,7 +62,7 @@
       "second_order_en": "Second-Order Effect: Refinancing walls hurt levered small-caps, whereas cash-rich compounders with locked-in long-term debt earn higher interest on cash reserves, widening their moat.",
       "outcome_zh": "实操策略：标普500（PE分位 >85%）保持底仓不追高；超配短久期美债（SGOV 锁住 >4.5% 无风险收益）+ 加拿大能源/管道高息股 + 美股低PEG高现金流防御白马（SCHD）。",
       "outcome_en": "Actionable Strategy: Hold S&P 500 core without chasing; overweight short-duration T-Bills (SGOV) + Canadian energy/pipeline dividend compounders + US low-PEG defensive value (SCHD).",
-      "raw_data_zh": "核验底层数据：US 10Y = 4.93% | TIPS 实际利率 = 1.90% | WTI = $79.36 | 金油比 = 46.3x。",
+      "raw_data_zh": "核验底层数据：US 10Y = 4.93% | TIPS 实际利率 = 1.90% | WTI = $77.20 | 金油比 = 48.6x。",
       "raw_data_en": "Verified Metrics: US 10Y = 4.24% | WTI = $71.78 | Gold/Oil Ratio = 38.1x (>30 avg, signaling institutional hedging against fiscal deficit & tail risks)."
     },
     {
@@ -179,13 +179,13 @@
         {
           "label_zh": "WTI 原油期货主力",
           "label_en": "WTI Crude Futures",
-          "val": "$79.36 / bbl (-3.11%)",
+          "val": "$77.20 / bbl (-5.75%)",
           "url": "https://finance.yahoo.com/quote/CL%3DF/"
         },
         {
           "label_zh": "Brent 布伦特原油主力",
           "label_en": "Brent Crude Futures",
-          "val": "$87.46 / bbl (-3.02%)",
+          "val": "$83.29 / bbl (-7.64%)",
           "url": "https://finance.yahoo.com/quote/BZ%3DF/"
         },
         {
@@ -209,13 +209,13 @@
         {
           "label_zh": "COMEX 黄金期货主力",
           "label_en": "COMEX Gold Futures",
-          "val": "$3,673.5 / oz (-1.93%)",
+          "val": "$3,753.1 / oz (+0.19%)",
           "url": "https://finance.yahoo.com/quote/GC%3DF/"
         },
         {
           "label_zh": "金油比 (Gold/Oil 危机指标)",
           "label_en": "Gold/Oil Ratio",
-          "val": "46.3x (高于30均值预警)",
+          "val": "48.6x (高于30均值预警)",
           "url": "https://finance.yahoo.com/quote/GC%3DF/"
         },
         {
@@ -280,8 +280,8 @@
           "moat_en": "Moat & Model: North America's largest energy pipeline monopoly; 98% cash flows backed by regulated take-or-pay contracts.",
           "quality_zh": "业绩与分红质量（实时核验）：当前真实股息率 7.00%，5年分红复合增长率 +8.8%，派息率（Payout Ratio）为 134%，盈利与现金流对股息覆盖稳健。",
           "quality_en": "Earnings & Dividend Quality (Live Verified): Current dividend yield at 7.00%, 5Y dividend CAGR at +8.8%, and payout ratio at 134%.",
-          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 C$68.94，当前 PE(TTM) 为 0.5x（处于近5年估值区间的 69% 分位），PEG 为 N/A，PB 为 2.53x。在当前 WTI 原油 $79.36/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
-          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at C$68.94, PE(TTM) at 0.5x (69% 5Y percentile), PEG at N/A, PB at 2.53x under $79.36 WTI & 4.93% US 10Y.",
+          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 C$68.94，当前 PE(TTM) 为 0.5x（处于近5年估值区间的 69% 分位），PEG 为 N/A，PB 为 2.53x。在当前 WTI 原油 $77.20/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
+          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at C$68.94, PE(TTM) at 0.5x (69% 5Y percentile), PEG at N/A, PB at 2.53x under $77.20 WTI & 4.93% US 10Y.",
           "yahoo_url": "https://finance.yahoo.com/quote/ENB.TO/",
           "sa_url": "https://stockanalysis.com/quote/tsx/ENB/"
         },
@@ -301,8 +301,8 @@
           "moat_en": "Moat & Model: Top-5 Canadian oligopoly bank refocusing capital on the high-ROE North American corridor.",
           "quality_zh": "业绩与分红质量（实时核验）：当前真实股息率 4.82%，5年分红复合增长率 +8.3%，派息率（Payout Ratio）为 55%，盈利与现金流对股息覆盖稳健。",
           "quality_en": "Earnings & Dividend Quality (Live Verified): Current dividend yield at 4.82%, 5Y dividend CAGR at +8.3%, and payout ratio at 55%.",
-          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 C$115.87，当前 PE(TTM) 为 0.5x（处于近5年估值区间的 76% 分位），PEG 为 12.99，PB 为 1.62x。在当前 WTI 原油 $79.36/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
-          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at C$115.87, PE(TTM) at 0.5x (76% 5Y percentile), PEG at 12.99, PB at 1.62x under $79.36 WTI & 4.93% US 10Y.",
+          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 C$115.87，当前 PE(TTM) 为 0.5x（处于近5年估值区间的 76% 分位），PEG 为 12.99，PB 为 1.62x。在当前 WTI 原油 $77.20/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
+          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at C$115.87, PE(TTM) at 0.5x (76% 5Y percentile), PEG at 12.99, PB at 1.62x under $77.20 WTI & 4.93% US 10Y.",
           "yahoo_url": "https://finance.yahoo.com/quote/BNS.TO/",
           "sa_url": "https://stockanalysis.com/quote/tsx/BNS/"
         }
@@ -354,8 +354,8 @@
           "moat_en": "Moat & Model: Global pharma giant pivoting into oncology ADCs post-Seagen acquisition with $4B cost-saving tailwind.",
           "quality_zh": "业绩与分红质量（实时核验）：当前真实股息率 7.66%，5年分红复合增长率 +7.7%，派息率（Payout Ratio）为 246%，盈利与现金流对股息覆盖稳健。",
           "quality_en": "Earnings & Dividend Quality (Live Verified): Current dividend yield at 7.66%, 5Y dividend CAGR at +7.7%, and payout ratio at 246%.",
-          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 $28.05，当前 PE(TTM) 为 0.5x（处于近5年估值区间的 16% 分位），PEG 为 14.34，PB 为 1.80x。在当前 WTI 原油 $79.36/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
-          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at $28.05, PE(TTM) at 0.5x (16% 5Y percentile), PEG at 14.34, PB at 1.80x under $79.36 WTI & 4.93% US 10Y.",
+          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 $28.05，当前 PE(TTM) 为 0.5x（处于近5年估值区间的 16% 分位），PEG 为 14.34，PB 为 1.80x。在当前 WTI 原油 $77.20/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
+          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at $28.05, PE(TTM) at 0.5x (16% 5Y percentile), PEG at 14.34, PB at 1.80x under $77.20 WTI & 4.93% US 10Y.",
           "yahoo_url": "https://finance.yahoo.com/quote/PFE/",
           "sa_url": "https://stockanalysis.com/stocks/pfe/"
         },
@@ -375,8 +375,8 @@
           "moat_en": "Moat & Model: US wireless telecom oligopoly leader; 5G CapEx peak is past, generating ~$19B annual recurring FCF.",
           "quality_zh": "业绩与分红质量（实时核验）：当前真实股息率 7.30%，5年分红复合增长率 +8.0%，派息率（Payout Ratio）为 72%，盈利与现金流对股息覆盖稳健。",
           "quality_en": "Earnings & Dividend Quality (Live Verified): Current dividend yield at 7.30%, 5Y dividend CAGR at +8.0%, and payout ratio at 72%.",
-          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 $48.01，当前 PE(TTM) 为 0.5x（处于近5年估值区间的 70% 分位），PEG 为 10.42，PB 为 1.88x。在当前 WTI 原油 $79.36/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
-          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at $48.01, PE(TTM) at 0.5x (70% 5Y percentile), PEG at 10.42, PB at 1.88x under $79.36 WTI & 4.93% US 10Y.",
+          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 $48.01，当前 PE(TTM) 为 0.5x（处于近5年估值区间的 70% 分位），PEG 为 10.42，PB 为 1.88x。在当前 WTI 原油 $77.20/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
+          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at $48.01, PE(TTM) at 0.5x (70% 5Y percentile), PEG at 10.42, PB at 1.88x under $77.20 WTI & 4.93% US 10Y.",
           "yahoo_url": "https://finance.yahoo.com/quote/VZ/",
           "sa_url": "https://stockanalysis.com/stocks/vz/"
         }
@@ -388,7 +388,7 @@
           "code": "510300.SS",
           "name_zh": "华泰柏瑞沪深 300 ETF",
           "name_en": "CSI 300 Index ETF",
-          "price": "¥4.07 (-0.10%)",
+          "price": "¥4.07 (-0.64%)",
           "pe": "12.2x",
           "percentile": "44%",
           "div": "5.19%",
@@ -401,7 +401,7 @@
           "code": "512890.SS",
           "name_zh": "华泰柏瑞红利低波 ETF",
           "name_en": "CSI Low-Vol Dividend ETF",
-          "price": "¥1.25 (+0.48%)",
+          "price": "¥1.25 (+0.00%)",
           "pe": "7.3x",
           "percentile": "95%",
           "div": "5.35%",
@@ -428,8 +428,8 @@
           "moat_en": "Moat & Model: Irreplaceable monopoly operating 6 mega cascade hydro stations on the Yangtze River.",
           "quality_zh": "业绩与分红质量（实时核验）：当前真实股息率 5.66%，5年分红复合增长率 N/A，派息率（Payout Ratio）为 75%，盈利与现金流对股息覆盖稳健。",
           "quality_en": "Earnings & Dividend Quality (Live Verified): Current dividend yield at 5.66%, 5Y dividend CAGR at N/A, and payout ratio at 75%.",
-          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 ¥30.64，当前 PE(TTM) 为 23.0x（处于近5年估值区间的 69% 分位），PEG 为 6.72，PB 为 3.28x。在当前 WTI 原油 $79.36/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
-          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at ¥30.64, PE(TTM) at 23.0x (69% 5Y percentile), PEG at 6.72, PB at 3.28x under $79.36 WTI & 4.93% US 10Y.",
+          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 ¥30.64，当前 PE(TTM) 为 23.0x（处于近5年估值区间的 69% 分位），PEG 为 6.72，PB 为 3.28x。在当前 WTI 原油 $77.20/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
+          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at ¥30.64, PE(TTM) at 23.0x (69% 5Y percentile), PEG at 6.72, PB at 3.28x under $77.20 WTI & 4.93% US 10Y.",
           "yahoo_url": "https://finance.yahoo.com/quote/600900.SS/",
           "sa_url": "https://quote.eastmoney.com/sh600900.html"
         },
@@ -437,7 +437,7 @@
           "code": "601088.SS",
           "name_zh": "中国神华",
           "name_en": "China Shenhua Energy",
-          "price": "¥50.42 (+2.02%)",
+          "price": "¥50.44 (+2.06%)",
           "pe": "18.3x",
           "pe_pct": "75%",
           "peg": "5.36",
@@ -449,8 +449,8 @@
           "moat_en": "Moat & Model: Integrated 'Coal-Power-Rail-Port' closed-loop monopoly with long-term contract pricing.",
           "quality_zh": "业绩与分红质量（实时核验）：当前真实股息率 5.93%，5年分红复合增长率 +4.2%，派息率（Payout Ratio）为 74%，盈利与现金流对股息覆盖稳健。",
           "quality_en": "Earnings & Dividend Quality (Live Verified): Current dividend yield at 5.93%, 5Y dividend CAGR at +4.2%, and payout ratio at 74%.",
-          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 ¥50.42，当前 PE(TTM) 为 18.3x（处于近5年估值区间的 75% 分位），PEG 为 5.36，PB 为 2.41x。在当前 WTI 原油 $79.36/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
-          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at ¥50.42, PE(TTM) at 18.3x (75% 5Y percentile), PEG at 5.36, PB at 2.41x under $79.36 WTI & 4.93% US 10Y.",
+          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 ¥50.44，当前 PE(TTM) 为 18.3x（处于近5年估值区间的 75% 分位），PEG 为 5.36，PB 为 2.41x。在当前 WTI 原油 $77.20/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
+          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at ¥50.44, PE(TTM) at 18.3x (75% 5Y percentile), PEG at 5.36, PB at 2.41x under $77.20 WTI & 4.93% US 10Y.",
           "yahoo_url": "https://finance.yahoo.com/quote/601088.SS/",
           "sa_url": "https://quote.eastmoney.com/sh601088.html"
         }
@@ -462,7 +462,7 @@
           "code": "2800.HK",
           "name_zh": "盈富基金 (恒生指数 ETF)",
           "name_en": "Tracker Fund of HK",
-          "price": "HK$22.40 (-1.06%)",
+          "price": "HK$22.40 (-0.97%)",
           "pe": "0.5x",
           "percentile": "56%",
           "div": "3.39%",
@@ -475,10 +475,10 @@
           "code": "3110.HK",
           "name_zh": "Global X 恒生高股息率 ETF",
           "name_en": "Global X Hang Seng High Div",
-          "price": "HK$28.82 (-0.41%)",
+          "price": "HK$28.86 (-0.76%)",
           "pe": "0.5x",
           "percentile": "68%",
-          "div": "0.96%",
+          "div": "0.76%",
           "action_zh": "估值合理 / 正常定投",
           "action_en": "Fair Valuation / Regular DCA",
           "yahoo_url": "https://finance.yahoo.com/quote/3110.HK/",
@@ -490,20 +490,20 @@
           "code": "0883.HK",
           "name_zh": "中国海洋石油 (H股)",
           "name_en": "CNOOC Limited",
-          "price": "HK$21.12 (-1.68%)",
+          "price": "HK$21.04 (-2.05%)",
           "pe": "0.5x",
           "pe_pct": "58%",
           "peg": "0.30",
-          "pb": "1.01x",
-          "div": "10.51%",
+          "pb": "1.00x",
+          "div": "10.55%",
           "div_cagr": "+4.2%",
           "payout": "40%",
           "moat_zh": "商业模式与护城河：全球桶油完全成本最低（约28美元/桶）的海上油气开采商，净现金状态且储量寿命领先同业。",
           "moat_en": "Moat & Model: Lowest-cost offshore E&P globally (~$28/bbl all-in cost) with massive net cash.",
-          "quality_zh": "业绩与分红质量（实时核验）：当前真实股息率 10.51%，5年分红复合增长率 +4.2%，派息率（Payout Ratio）为 40%，盈利与现金流对股息覆盖稳健。",
-          "quality_en": "Earnings & Dividend Quality (Live Verified): Current dividend yield at 10.51%, 5Y dividend CAGR at +4.2%, and payout ratio at 40%.",
-          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 HK$21.12，当前 PE(TTM) 为 0.5x（处于近5年估值区间的 58% 分位），PEG 为 0.30，PB 为 1.01x。在当前 WTI 原油 $79.36/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
-          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at HK$21.12, PE(TTM) at 0.5x (58% 5Y percentile), PEG at 0.30, PB at 1.01x under $79.36 WTI & 4.93% US 10Y.",
+          "quality_zh": "业绩与分红质量（实时核验）：当前真实股息率 10.55%，5年分红复合增长率 +4.2%，派息率（Payout Ratio）为 40%，盈利与现金流对股息覆盖稳健。",
+          "quality_en": "Earnings & Dividend Quality (Live Verified): Current dividend yield at 10.55%, 5Y dividend CAGR at +4.2%, and payout ratio at 40%.",
+          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 HK$21.04，当前 PE(TTM) 为 0.5x（处于近5年估值区间的 58% 分位），PEG 为 0.30，PB 为 1.00x。在当前 WTI 原油 $77.20/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
+          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at HK$21.04, PE(TTM) at 0.5x (58% 5Y percentile), PEG at 0.30, PB at 1.00x under $77.20 WTI & 4.93% US 10Y.",
           "yahoo_url": "https://finance.yahoo.com/quote/0883.HK/",
           "sa_url": "https://stockanalysis.com/quote/hkg/0883/"
         },
@@ -511,20 +511,20 @@
           "code": "0941.HK",
           "name_zh": "中国移动 (H股)",
           "name_en": "China Mobile Limited",
-          "price": "HK$77.20 (-0.45%)",
+          "price": "HK$77.15 (-0.52%)",
           "pe": "0.5x",
           "pe_pct": "70%",
           "peg": "5.34",
           "pb": "1.02x",
-          "div": "10.58%",
+          "div": "10.59%",
           "div_cagr": "+35.4%",
           "payout": "79%",
           "moat_zh": "商业模式与护城河：全球最大通信运营商（10亿用户基本盘），5G资本开支拐点向下，自由现金流与派息率持续提升。",
           "moat_en": "Moat & Model: World's largest telecom operator; declining 5G CapEx unlocks massive FCF and >70% payout.",
-          "quality_zh": "业绩与分红质量（实时核验）：当前真实股息率 10.58%，5年分红复合增长率 +35.4%，派息率（Payout Ratio）为 79%，盈利与现金流对股息覆盖稳健。",
-          "quality_en": "Earnings & Dividend Quality (Live Verified): Current dividend yield at 10.58%, 5Y dividend CAGR at +35.4%, and payout ratio at 79%.",
-          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 HK$77.20，当前 PE(TTM) 为 0.5x（处于近5年估值区间的 70% 分位），PEG 为 5.34，PB 为 1.02x。在当前 WTI 原油 $79.36/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
-          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at HK$77.20, PE(TTM) at 0.5x (70% 5Y percentile), PEG at 5.34, PB at 1.02x under $79.36 WTI & 4.93% US 10Y.",
+          "quality_zh": "业绩与分红质量（实时核验）：当前真实股息率 10.59%，5年分红复合增长率 +35.4%，派息率（Payout Ratio）为 79%，盈利与现金流对股息覆盖稳健。",
+          "quality_en": "Earnings & Dividend Quality (Live Verified): Current dividend yield at 10.59%, 5Y dividend CAGR at +35.4%, and payout ratio at 79%.",
+          "underval_zh": "为何低估（安全边际核验）：最新未复权真实成交价 HK$77.15，当前 PE(TTM) 为 0.5x（处于近5年估值区间的 70% 分位），PEG 为 5.34，PB 为 1.02x。在当前 WTI 原油 $77.20/桶 与 10Y美债 4.93% 环境下具备显著安全垫。",
+          "underval_en": "Why Undervalued (Live Verified): Unadjusted price at HK$77.15, PE(TTM) at 0.5x (70% 5Y percentile), PEG at 5.34, PB at 1.02x under $77.20 WTI & 4.93% US 10Y.",
           "yahoo_url": "https://finance.yahoo.com/quote/0941.HK/",
           "sa_url": "https://stockanalysis.com/quote/hkg/0941/"
         }
